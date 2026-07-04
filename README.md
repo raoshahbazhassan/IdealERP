@@ -1,0 +1,2 @@
+# IdealERP
+Integrating businesses
